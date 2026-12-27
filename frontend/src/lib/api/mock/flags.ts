@@ -1,7 +1,7 @@
 // DEV ONLY. A switch for checking error screens: while it is on, every mock call fails as if
 // the server could not be reached. Kept for this browser tab only (sessionStorage).
 
-export const SIMULATE_FAILURE_KEY = "bitaran:dev-only:simulate-failure";
+export const SIMULATE_FAILURE_KEY = "nepbiz:dev-only:simulate-failure";
 
 const listeners = new Set<() => void>();
 

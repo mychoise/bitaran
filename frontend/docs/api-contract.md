@@ -1,4 +1,4 @@
-# Bitaran app API contract
+# Nepbiz app API contract
 
 > **The backend now exists** (`../backend`, NestJS). Its own routes are what count, for example `/product-categories` rather than `/categories`. `docs/backend-gaps.md` lists every difference from this contract and what the frontend does about it.
 

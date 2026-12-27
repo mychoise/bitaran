@@ -13,7 +13,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata(
   "/contact",
   "Contact",
-  "Request a demo of Bitaran or ask a question. Call, email or message us on WhatsApp.",
+  "Request a demo of Nepbiz or ask a question. Call, email or message us on WhatsApp.",
 );
 
 const questions: AccordionItem[] = [
@@ -65,7 +65,7 @@ export default function ContactPage() {
       <PageHero
         id="contact-title"
         title="Request a demo"
-        lead="Tell us about your business and we will show you Bitaran."
+        lead="Tell us about your business and we will show you Nepbiz."
       />
 
       <section aria-labelledby="form-title" className="py-section-s">

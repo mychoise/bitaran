@@ -6,7 +6,7 @@ import { FinalCta } from "@/components/home/FinalCta";
 import { pageMetadata } from "@/lib/metadata";
 
 const description =
-  "Every feature of Bitaran: routes and daily plans, the salesman's phone screen, visit photos, invoices, udharo, payments with proof, expenses, stock reconcile, returns, reports, roles and shop login.";
+  "Every feature of Nepbiz: routes and daily plans, the salesman's phone screen, visit photos, invoices, udharo, payments with proof, expenses, stock reconcile, returns, reports, roles and shop login.";
 
 export const metadata: Metadata = pageMetadata("/features", "Features", description);
 

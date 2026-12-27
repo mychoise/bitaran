@@ -1,6 +1,6 @@
 "use client";
 
-// "Who does what": one tab per kind of login. Each shows where that person uses Bitaran, their
+// "Who does what": one tab per kind of login. Each shows where that person uses Nepbiz, their
 // morning, day and evening, what they can and cannot do, and the screen they work in.
 // A tab list with arrow keys, Home and End; every panel is in the page for search engines and
 // for anyone without JavaScript, with only the chosen one shown.

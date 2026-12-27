@@ -34,8 +34,8 @@ export const sampleStories = [
  * so nobody can accidentally write to or call a real stranger.
  */
 export const sampleContact = {
-  salesEmail: "sales@bitaran.example.com",
-  supportEmail: "support@bitaran.example.com",
+  salesEmail: "sales@nepbiz.example.com",
+  supportEmail: "support@nepbiz.example.com",
   phone: "+977 9800000000",
 };
 

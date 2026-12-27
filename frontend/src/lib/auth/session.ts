@@ -6,7 +6,7 @@ import { createHmac, timingSafeEqual } from "node:crypto";
 import { isProduction, sessionSecret } from "./env";
 import type { Profile } from "./types";
 
-export const SESSION_COOKIE = "bitaran_session";
+export const SESSION_COOKIE = "nepbiz_session";
 export const SESSION_MAX_AGE = 60 * 60 * 24; // one day, the same as the access token
 
 export type Session = { v: 1; token: string; profile: Profile; exp: number };

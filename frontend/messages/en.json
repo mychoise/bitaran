@@ -45,7 +45,7 @@
       "open": "Open "
     },
     "Camera": {
-      "noMediaApi": "This browser cannot open the camera. Open Bitaran in Chrome on the phone.",
+      "noMediaApi": "This browser cannot open the camera. Open Nepbiz in Chrome on the phone.",
       "permissionDenied": "Camera permission was refused. Allow the camera for this site in the browser settings, then try again.",
       "notFound": "No camera was found on this device.",
       "startFailed": "The camera could not start. Try again.",
@@ -221,7 +221,7 @@
   },
   "LoginPage": {
     "title": "Sign in",
-    "subtitle": "Choose how you use Bitaran.",
+    "subtitle": "Choose how you use Nepbiz.",
     "staffChoiceTitle": "I work here",
     "staffChoiceLine": "For the owner, managers and salesmen of a wholesale business.",
     "shopChoiceTitle": "I'm a shop",

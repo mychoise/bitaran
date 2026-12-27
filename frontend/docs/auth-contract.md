@@ -1,4 +1,4 @@
-# Bitaran authentication contract
+# Nepbiz authentication contract
 
 > **PROPOSED. Not yet verified against the real backend.**
 > The frontend's login screens are built against the shapes below. They were designed on the
@@ -25,7 +25,7 @@
 There is **no public registration endpoint** and no sign-up page. Accounts are created inside
 the business:
 
-- A new business and its **owner** account are created by the company running Bitaran during setup.
+- A new business and its **owner** account are created by the company running Nepbiz during setup.
 - The **owner** (and, if the backend allows it, managers) create **manager, salesman and shop** accounts and reset their passwords.
 
 Those account-management endpoints are **not part of this contract**. They belong to the app's

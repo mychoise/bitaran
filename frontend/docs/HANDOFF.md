@@ -1,4 +1,4 @@
-# Bitaran frontend: handoff
+# Nepbiz frontend: handoff
 
 State of the work as of 5 Nov 2026 (through Step 12, the polish and hand-over pass), for an agent picking it up. Everything lives in `frontend/`.
 
@@ -55,7 +55,7 @@ Every account's password is `test-pass-123` (see `README-dev-login.md`).
 | `salesman@example.com`, `salesman2@example.com` | `/app/salesman` |
 | `shop@example.com`, `shop2@example.com`, `shop3@example.com` | `/app/shop` |
 
-The session is a signed httpOnly cookie (`bitaran_session`), never localStorage.
+The session is a signed httpOnly cookie (`nepbiz_session`), never localStorage.
 
 ## Architecture
 
@@ -63,7 +63,7 @@ The session is a signed httpOnly cookie (`bitaran_session`), never localStorage.
 - **`src/lib/api/types.ts`:** domain types.
   - Money is **integer paisa**.
   - Business dates are Nepal `YYYY-MM-DD`; instants are ISO strings.
-- **`src/lib/api/mock/`:** the in-browser mock, persisted in localStorage under `bitaran:dev-only:demo-data`. Mock data only; the session never goes there.
+- **`src/lib/api/mock/`:** the in-browser mock, persisted in localStorage under `nepbiz:dev-only:demo-data`. Mock data only; the session never goes there.
   - `rules.ts`: business rules as pure functions, tested in `rules.test.ts`. The mock obeys them, and the backend must too.
   - `seed.ts`: deterministic demo data. `DEMO_DATA_VERSION` is 10 (it includes the idempotency store, a photo with no camera time, and three months of salaries); bump it when the data's shape changes.
   - `index.ts`: `createMockClient(viewer)`. **Every answer is a `structuredClone`**: the store's objects never reach the screens, so in-place changes are seen as new data by React Query. It is role-scoped: salesmen see their own records, and cost price is stripped for non-managers. Not-yet-built writes throw `not_built_yet`.

@@ -10,7 +10,7 @@ export function TrustedBy() {
       <div className="container grid grid-cols-1 items-center gap-6 lg:grid-cols-12">
         <div className="lg:col-span-3">
           <h2 id="trusted-title" className="text-title tracking-normal">
-            Wholesalers using Bitaran
+            Wholesalers using Nepbiz
           </h2>
           <p className="mt-1 text-sm text-muted">Sample names</p>
         </div>

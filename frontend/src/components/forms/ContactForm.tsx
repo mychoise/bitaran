@@ -226,7 +226,7 @@ export function ContactFormFromQuery() {
         salesmen: pick("salesmen"),
         shops: pick("shops"),
         phone: pick("phone"),
-        message: quote ? "I would like a price for Bitaran." : undefined,
+        message: quote ? "I would like a price for Nepbiz." : undefined,
       }}
     />
   );

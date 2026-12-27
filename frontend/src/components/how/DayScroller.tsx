@@ -1,6 +1,6 @@
 "use client";
 
-// "A day with Bitaran": the salesman's phone stays in place beside the four parts of the day,
+// "A day with Nepbiz": the salesman's phone stays in place beside the four parts of the day,
 // and its screen follows the part being read. The four points along the top of the phone are the
 // same four parts; the one in view is marked.
 //

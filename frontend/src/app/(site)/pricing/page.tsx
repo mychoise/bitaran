@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata(
   "/pricing",
   "Pricing",
-  "Bitaran is priced for your business: the number of salesmen and shops, data import and training, and the support you need. Ask for a quote.",
+  "Nepbiz is priced for your business: the number of salesmen and shops, data import and training, and the support you need. Ask for a quote.",
 );
 
 // [CONFIRM WITH ME] The factors that set the price.
