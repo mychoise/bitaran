@@ -10,8 +10,8 @@ const wait = () => new Promise((r) => setTimeout(r, DELAY_MS));
 // Password changes last until the dev server restarts and are never written to a file.
 // Tokens are random and mapped to an account, like a real opaque token.
 type MockState = { changedPasswords: Map<string, string>; tokens: Map<string, string> };
-const holder = globalThis as typeof globalThis & { __nepbizMockAuth?: MockState };
-const state = (holder.__nepbizMockAuth ??= { changedPasswords: new Map(), tokens: new Map() });
+const holder = globalThis as typeof globalThis & { __bitaranMockAuth?: MockState };
+const state = (holder.__bitaranMockAuth ??= { changedPasswords: new Map(), tokens: new Map() });
 const { changedPasswords, tokens } = state;
 
 const passwordFor = (a: MockAccount) => changedPasswords.get(a.profile.id) ?? MOCK_PASSWORD;

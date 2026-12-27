@@ -1,6 +1,6 @@
-# Nepbiz frontend
+# Bitaran frontend
 
-The website and the app for Nepbiz, a field-sales tool for Nepali wholesalers. It covers:
+The website and the app for Bitaran, a field-sales tool for Nepali wholesalers. It covers:
 
 - **Website:** the public pages and the login pages.
 - **Manager and owner app:** day plans, sales, payments, shops, routes, products, returns, expenses, photos, reports, staff and settings.
@@ -55,7 +55,7 @@ Two server-only settings choose where sign-in and data come from. Both default t
 | `AUTH_MODE` | Sign-in checks the demo accounts in `src/lib/auth/mock.ts` | Sign-in calls the backend through `src/lib/auth/http.ts` |
 | `API_MODE` | Screens read and write the in-browser demo store (`src/lib/api/mock/`) | Screens call the backend through `src/lib/api/http.ts` |
 
-**Sign-in.** The login pages post to `/api/auth/staff/login` and `/api/auth/shop/login`. The server keeps the session in a signed **httpOnly cookie** (`nepbiz_session`), never in localStorage. `src/proxy.ts` and `src/lib/auth/areas.ts` send each role to its own area and block the others.
+**Sign-in.** The login pages post to `/api/auth/staff/login` and `/api/auth/shop/login`. The server keeps the session in a signed **httpOnly cookie** (`bitaran_session`), never in localStorage. `src/proxy.ts` and `src/lib/auth/areas.ts` send each role to its own area and block the others.
 
 **Data.**
 - Every screen talks to one interface, `ApiClient` (`src/lib/api/client.ts`), through React Query hooks (`useApiQuery` and `useApiMutation` in `src/lib/api/provider.tsx`).
@@ -65,7 +65,7 @@ Two server-only settings choose where sign-in and data come from. Both default t
 
 **Demo data.**
 - `src/lib/api/mock/seed.ts` builds a fixed set of sample shops, products, day plans and so on.
-- It's kept in this browser's localStorage under `nepbiz:dev-only:demo-data`. That storage is for mock data only.
+- It's kept in this browser's localStorage under `bitaran:dev-only:demo-data`. That storage is for mock data only.
 - When `DEMO_DATA_VERSION` in `seed.ts` changes, the store starts again from the seed.
 
 **Dev menu** (in the "Demo data" ribbon at the top of the app):

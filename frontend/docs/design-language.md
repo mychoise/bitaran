@@ -1,4 +1,4 @@
-# Nepbiz design language
+# Bitaran design language
 
 The website in `frontend/` is the only design reference. This file records what it uses, so the
 application screens can match it, and lists the gaps the app needs filled, each with a proposal.

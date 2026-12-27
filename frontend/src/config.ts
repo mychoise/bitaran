@@ -5,9 +5,9 @@ const read = (value: string | undefined, fallback: string) =>
   value && value.trim() !== "" ? value.trim() : fallback;
 
 export const config = {
-  productName: "Nepbiz",
+  productName: "Bitaran",
   /** Public address of this marketing site, used for canonical URLs, Open Graph and the sitemap. */
-  siteUrl: read(process.env.NEXT_PUBLIC_SITE_URL, "https://nepbiz.example.com").replace(/\/$/, ""),
+  siteUrl: read(process.env.NEXT_PUBLIC_SITE_URL, "https://bitaran.example.com").replace(/\/$/, ""),
   /** Where the Login button goes: this site's login chooser by default. */
   appUrl: read(process.env.NEXT_PUBLIC_APP_URL, "/login"),
   /** Where "Request a demo" goes. Defaults to this site's contact page. */

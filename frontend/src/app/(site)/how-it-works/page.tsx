@@ -15,7 +15,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata(
   "/how-it-works",
   "How it works",
-  "Get started in three steps, then see one day with Nepbiz: the morning plan, sales at the shops, the evening count and the reports.",
+  "Get started in three steps, then see one day with Bitaran: the morning plan, sales at the shops, the evening count and the reports.",
 );
 
 const start = [
@@ -164,7 +164,7 @@ export default function HowItWorksPage() {
       <section aria-labelledby="day-title" className="border-y border-rule bg-paper-2 py-section-s">
         <div className="container">
           <div className="flex flex-col gap-2 lg:flex-row lg:items-end lg:justify-between">
-            <h2 id="day-title">A day with Nepbiz</h2>
+            <h2 id="day-title">A day with Bitaran</h2>
             <SampleNote>An example salesman and example shops</SampleNote>
           </div>
           <DayScroller parts={day} />

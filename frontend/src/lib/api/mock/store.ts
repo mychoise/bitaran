@@ -4,7 +4,7 @@
 
 import { DEMO_DATA_VERSION, seedDemoData, type DemoData } from "./seed.ts";
 
-export const DEMO_STORAGE_KEY = "nepbiz:dev-only:demo-data";
+export const DEMO_STORAGE_KEY = "bitaran:dev-only:demo-data";
 
 let cache: DemoData | null = null;
 
